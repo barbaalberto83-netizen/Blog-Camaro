@@ -1,0 +1,77 @@
+body{
+    font-family: Arial, sans-serif;
+    color: black;
+    margin: 0;
+    padding: 10px;
+    background-color: gray;
+}
+header{
+    background-color: aquamarine;
+    color: black;
+    padding: 20px;
+    text-align: center;
+}
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+nav ul li{
+    display: inline;
+    margin-right: 15px;
+}
+nav ul li a{
+    color: rgb(8, 8, 97);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 3px;
+    border-radius: 5px;
+}
+nav ul li a:hover{
+    background-color: rgb(235, 235, 235);
+}
+h1{
+    color: rgb(0, 0, 0);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 2.5em;
+}
+h2,h3{
+    color: white;
+    font-family: Arial, sans-serif;
+}
+h3{
+    text-align: center;
+}
+footer{
+    background-color: aquamarine;
+    color: black;
+    padding: 5px;
+    text-align: center;
+    width: 100%;
+    height: 50px;
+    bottom: 0;
+    position: fixed;
+}
+.Versiones{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+.Versión{
+    text-align: center;
+    width: 20%;
+}
+.Versión h4{
+    color: black;
+}
+.Versión img{
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid;
+}
+main{
+    padding: 20px;
+}
